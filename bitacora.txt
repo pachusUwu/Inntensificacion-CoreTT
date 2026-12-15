@@ -2,6 +2,8 @@ Ian Quiroga. Santino Laudati.
 
 Mi primer archivo utilizando git para el mejor foro de video juegos. "CoreTT"
 
-Hoy aprendí a crear mi primer repositorio Git.
+
 
 Hoy aprendí que Git puede registrar todas las modificaciones realizadas sobre un archivo.
+
+Probando como detecta lineas borradas.
