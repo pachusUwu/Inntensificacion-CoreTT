@@ -1,0 +1,3 @@
+Ian Quiroga. Santino Laudati.
+
+Mi primer archivo utilizando git para el mejor foro de video juegos. "CoreTT"
