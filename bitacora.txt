@@ -9,3 +9,5 @@ Probando como detecta lineas borradas.
 Esta será una nueva versión registrada mediante Git.
 
 Esta información fue agregada desde la rama experimentos
+
+Esta modificación fue realizada por colaborador
